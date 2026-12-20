@@ -3,8 +3,8 @@
 > 🤖 **AI 辅助生成项目** · 大学生学习项目，代码主要由 LLM 编码智能体（Codex CLI + DeepSeek）在人工指导与审查下生成。
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)]()
-[![MCP](https://img.shields.io/badge/MCP-stdio-purple.svg)]()
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
+[![MCP](https://img.shields.io/badge/MCP-stdio-purple.svg)](https://modelcontextprotocol.io/)
 
 **DeepSeek Harness (DSH) Web UI 的 MCP 桥接器** —— 把 DSH web 的 cordis RPC API（`HTTP /api/<endpoint>`）封装成 stdio 形式的 MCP 工具。任何 MCP 客户端（Hermes、Codex CLI、Claude Desktop 等）都可以驱动 DSH 会话，并享受 **prompt 前缀缓存复用**带来的速度与成本优势。
 
@@ -74,7 +74,7 @@ uv run dsh-web-mcp
 用 `hermes mcp add` 注册：
 
 ```powershell
-hermes mcp add dsh --command uv --args --directory C:\Users\chenty\Documents\feishu-bot\dsh-mcp run dsh-web-mcp
+hermes mcp add dsh --command uv --args --directory <path-to-dsh-web-mcp> run dsh-web-mcp
 ```
 
 > ⚠️ **踩坑记录（实测）**：
