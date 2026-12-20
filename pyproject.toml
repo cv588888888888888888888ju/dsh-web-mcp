@@ -4,13 +4,13 @@ version = "0.2.0"
 description = "MCP bridge for DeepSeek Harness (DSH) web UI — expose cordis RPC over /api/ as stdio MCP tools so any MCP client (Codex CLI, Claude Desktop) can drive DSH sessions with prompt-prefix cache reuse."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "chenty" }]
 keywords = ["deepseek", "deepseek-harness", "dsh", "mcp", "model-context-protocol", "agent", "harness"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",

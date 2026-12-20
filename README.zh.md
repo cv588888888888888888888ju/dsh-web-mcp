@@ -2,7 +2,7 @@
 
 > 🤖 **AI 辅助生成项目** · 大学生学习项目，代码主要由 LLM 编码智能体（Codex CLI + DeepSeek）在人工指导与审查下生成。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)]()
 [![MCP](https://img.shields.io/badge/MCP-stdio-purple.svg)]()
 
@@ -164,4 +164,4 @@ Pre-release。API 面跟随 DSH 0.1.0-rc.6 schema（`rpc-map.d.ts`）；如果�
 
 ## License
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
